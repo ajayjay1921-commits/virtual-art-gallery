@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+
+  <title>Feed | Virtual Art Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <!-- LEFT -->
+  <div class="top-left">
+    <button onclick="goToMyProfile()">My Profile</button>
+  </div>
+
+  <!-- CENTER -->
+  <h2 class="app-title">VIRTUAL ART GALLERY</h2>
+
+  <!-- RIGHT -->
+  <div class="top-actions">
+    <button onclick="goToNotifications()">🔔 <span id="notifCount"></span></button>
+    <button onclick="goToDraw()">🎨 Create</button>
+    <button onclick="toggleUpload()">⬆ Upload</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<div id="uploadSection" class="upload-panel">
+  <h3>Upload Artwork</h3>
+
+  <input type="text" id="title" placeholder="Title">
+  <textarea id="description" placeholder="Description"></textarea>
+  <input type="file" id="image">
+
+
+  <div class="sale-row">
+  <input type="checkbox" id="forSale">
+  <label for="forSale">Put for sale</label>
+</div>
+  <label>Minimum Base Price (₹)</label>
+<input type="number" id="minBid" placeholder="Enter starting price">
+<label>Auction Duration (minutes)</label>
+<input type="number" id="uploadDuration" placeholder="Enter duration (e.g. 2)">
+<label>Auction Start Time</label>
+
+<input type="datetime-local" id="uploadStartTime">
+<label class="sale-checkbox"></label>
+<label>Auction End Time</label>
+<input type="datetime-local" id="uploadEndTime">
+
+  
+</label>
+
+
+  <button onclick="uploadArtwork()">Upload</button>
+</div>
+
+<hr>
+
+
+
+
+
+
+<div id="artGrid" class="grid"></div>
+
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="js/feed.js"></script>
+
+</body>
+</html>

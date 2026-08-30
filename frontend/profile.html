@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Profile | Virtual Art Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <button onclick="goBack()">⬅</button>
+
+  <h2 id="username"></h2>
+  <p>
+    Followers: <span id="followers"></span> |
+    Following: <span id="following"></span>
+  </p>
+
+<button
+  id="followBtn"
+  onclick="followUser()"
+  style="margin-left:10px;"
+>
+  Follow
+</button>
+
+
+  <hr>
+
+  <h3>Artworks</h3>
+  <div id="artGrid" class="grid"></div>
+<div id="artDetail" style="display:none;"></div>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="js/profile.js"></script>
+  
+</body>
+</html>

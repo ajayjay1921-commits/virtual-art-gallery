@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Create Artwork</title>
+  <style>
+    canvas {
+      border: 1px solid black;
+      cursor: crosshair;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Create Artwork</h2>
+<button onclick="goBack()">⬅</button>
+
+<label>Color:</label>
+<input type="color" id="colorPicker">
+
+<label>Brush Size:</label>
+<input type="range" id="brushSize" min="1" max="20" value="5">
+
+<button onclick="setEraser()">Eraser</button>
+<button onclick="clearCanvas()">Clear</button>
+<br><br>
+
+<canvas id="canvas" width="1000" height="600"></canvas>
+
+<br><br>
+
+<input type="text" id="title" placeholder="Artwork Title"><br><br>
+<textarea id="description" placeholder="Description"></textarea><br><br>
+
+<label>
+  <input type="checkbox" id="forSale"> Put for sale
+</label>
+<br><br>
+
+<label>Minimum Base Price (₹)</label>
+<input type="number" id="minBid" placeholder="Enter starting price">
+<br><br>
+
+
+<label>Auction Duration (minutes)</label>
+<input type="number" id="auctionDuration" value="30" min="1">
+<label>Auction Start Time</label>
+<input type="datetime-local" id="startTime">
+
+<label>Auction End Time</label>
+<input type="datetime-local" id="endTime">
+<button onclick="saveArtwork()">Save & Upload</button>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="js/draw.js"></script>
+
+</body>
+</html>
